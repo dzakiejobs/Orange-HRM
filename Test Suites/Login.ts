@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestSuiteEntity>
+   <description></description>
+   <name>Login</name>
+   <tag></tag>
+   <isRerun>false</isRerun>
+   <mailRecipient></mailRecipient>
+   <numberOfRerun>0</numberOfRerun>
+   <pageLoadTimeout>30</pageLoadTimeout>
+   <pageLoadTimeoutDefault>true</pageLoadTimeoutDefault>
+   <rerunFailedTestCasesOnly>false</rerunFailedTestCasesOnly>
+   <rerunImmediately>false</rerunImmediately>
+   <testSuiteGuid>4c44049f-a773-437d-9a3b-0d3b41d7e900</testSuiteGuid>
+   <testCaseLink>
+      <guid>d016d326-e014-4322-a779-a2a2c18b426f</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Login</testCaseId>
+      <testDataLink>
+         <combinationType>ONE</combinationType>
+         <id>fbc3d8ec-4d09-4b33-b8d6-fba896195f57</id>
+         <iterationEntity>
+            <iterationType>ALL</iterationType>
+            <value></value>
+         </iterationEntity>
+         <testDataId>Data Files/Login</testDataId>
+      </testDataLink>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId>fbc3d8ec-4d09-4b33-b8d6-fba896195f57</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>username</value>
+         <variableId>a27c2323-9e13-4347-8062-fb75bca64c77</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>fbc3d8ec-4d09-4b33-b8d6-fba896195f57</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>password</value>
+         <variableId>77f4da87-d9a9-447d-ba98-e2a0cd9af7d7</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>fbc3d8ec-4d09-4b33-b8d6-fba896195f57</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>testType</value>
+         <variableId>8300ced2-6f34-4431-879c-aa871d02b504</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>fbc3d8ec-4d09-4b33-b8d6-fba896195f57</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>errorMsg</value>
+         <variableId>1d488b7e-ea92-4c83-952d-ed5592234fb0</variableId>
+      </variableLink>
+   </testCaseLink>
+</TestSuiteEntity>
